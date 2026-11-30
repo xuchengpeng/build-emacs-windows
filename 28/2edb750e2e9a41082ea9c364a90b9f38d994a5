@@ -1,0 +1,14 @@
+build-emacs.sh
+  h_76dde7977e1f21 71,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.30.1",
+  "base_commit_sha": "282edb750e2e9a41082ea9c364a90b9f38d994a5",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
