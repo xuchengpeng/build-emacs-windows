@@ -69,7 +69,8 @@ function download() {
   echo "Download from ${url}"
   curl -fL -o "emacs-${version}.tar.xz" "${url}"
   tar -xf emacs-${version}.tar.xz
-  cd /c/emacs/emacs-${version}
+  emacs_src_dir=$(ls -d /c/emacs/emacs-*/ | head -1)
+  cd ${emacs_src_dir}
 }
 
 function build() {
