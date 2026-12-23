@@ -111,8 +111,10 @@ function pack() {
   cp -v /${msys}/bin/libjbig-*.dll ${install_dir}/bin
   cp -v /${msys}/bin/libjpeg-*.dll ${install_dir}/bin
   cp -v /${msys}/bin/liblcms*.dll ${install_dir}/bin
+  cp -v /${msys}/bin/libleancrypto-*.dll ${install_dir}/bin
   cp -v /${msys}/bin/libLerc.dll ${install_dir}/bin
   cp -v /${msys}/bin/liblzma-*.dll ${install_dir}/bin
+  cp -v /${msys}/bin/liblzo2-*.dll ${install_dir}/bin
   cp -v /${msys}/bin/libmpc-*.dll ${install_dir}/bin
   cp -v /${msys}/bin/libmpfr-*.dll ${install_dir}/bin
   cp -v /${msys}/bin/libnettle-*.dll ${install_dir}/bin
